@@ -1,0 +1,27 @@
+name: build
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Build
+      run: dotnet build src/GeminiForChromeManager.csproj --configuration Release -p:EnableWindowsTargeting=true
+
+    - name: Run Smoke Tests
+      run: |
+        powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install-GeminiForChromeManager.ps1 -NoLaunch -BuildFromSource
+        powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Smoke.ps1
