@@ -163,6 +163,17 @@ The comprehensive smoke test safely backs up current user data, provisions a tem
 
 ---
 
+## 🤝 Community & Support
+
+We welcome contributions and feedback from the community!
+
+- **Contributing**: Please review our [Contributing Guidelines](CONTRIBUTING.md) to understand how you can help improve the project.
+- **Code of Conduct**: We expect all participants to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Security**: If you discover a security vulnerability, please follow the reporting instructions in our [Security Policy](SECURITY.md).
+- **Issues**: Use the provided issue templates for [Bug Reports](../../issues/new?template=bug_report.md) or [Feature Requests](../../issues/new?template=feature_request.md).
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for full details.
