@@ -10,6 +10,22 @@ Designed for power users, developers, and researchers who rely on Gemini in Chro
 
 ---
 
+## 📖 Table of Contents
+
+- [Key Features](#-key-features)
+- [Requirements](#-requirements)
+- [Installation](#-installation)
+- [Usage & Tray Menu](#-usage--tray-menu)
+- [Telemetry & Task History](#-telemetry--task-history)
+- [Advanced Configuration](#️-advanced-configuration)
+- [Troubleshooting](#-troubleshooting)
+- [Uninstallation](#️-uninstallation)
+- [Contributing](#-contributing)
+- [Developer Verification](#-developer-verification)
+- [License](#-license)
+
+---
+
 ## 🌟 Key Features
 
 - **Automated Scheduling**: Schedule and execute Gemini prompts directly in the Chrome side-panel.
@@ -137,6 +153,15 @@ Standard settings (Start with Windows, Diagnostics, Themes) are available via th
 
 ---
 
+## 🆘 Troubleshooting
+
+- **Gemini panel not opening:** Ensure the Gemini in Chrome feature is enabled and you are signed in. See the [Requirements](#️-requirements) section.
+- **Tasks not running:** Check the application's "Status" in the tray menu. Ensure the application is running and the task is enabled. You can also view the "Task History" for specific error codes.
+- **"GCTM-..." Error Codes:** Refer to the [Telemetry & Task History](#-telemetry--task-history) section for an explanation of error codes.
+- **Log Files:** Diagnostic logs can be found at `%AppData%\Gemini for Chrome Task Manager\logs`. They can provide further insight into issues.
+
+---
+
 ## 🗑️ Uninstallation
 
 You can seamlessly uninstall the application using standard Windows settings:
@@ -160,6 +185,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Smoke.ps1
 ```
 
 The comprehensive smoke test safely backs up current user data, provisions a temporary testing task, validates exception tracking (`GCTM-001`), and restores the environment perfectly.
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details on how to set up your environment, coding standards, and submitting pull requests.
+Please also adhere to our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
