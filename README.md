@@ -10,6 +10,26 @@ Designed for power users, developers, and researchers who rely on Gemini in Chro
 
 ---
 
+## 📑 Table of Contents
+
+- [🌟 Key Features](#-key-features)
+- [🛠️ Requirements](#️-requirements)
+- [🚀 Installation](#-installation)
+  - [Source Builds](#source-builds)
+- [💻 Usage & Tray Menu](#-usage--tray-menu)
+  - [Task Options](#task-options)
+  - [Execution & Cleanup Lifecycle](#execution--cleanup-lifecycle)
+- [📊 Telemetry & Task History](#-telemetry--task-history)
+- [⚙️ Advanced Configuration](#️-advanced-configuration)
+- [🛠️ Troubleshooting](#️-troubleshooting)
+- [🗑️ Uninstallation](#️-uninstallation)
+- [🧪 Developer Verification](#-developer-verification)
+- [🤝 Contributing](#-contributing)
+- [🔒 Security](#-security)
+- [📄 License](#-license)
+
+---
+
 ## 🌟 Key Features
 
 - **Automated Scheduling**: Schedule and execute Gemini prompts directly in the Chrome side-panel.
@@ -137,6 +157,16 @@ Standard settings (Start with Windows, Diagnostics, Themes) are available via th
 
 ---
 
+## 🛠️ Troubleshooting
+
+If you encounter issues:
+- Verify that your Chrome has the **Ask Gemini** side panel enabled.
+- Ensure no other applications are conflicting with UI automation on Chrome.
+- Check the diagnostic logs located at `%AppData%\Gemini for Chrome Task Manager\logs` for detailed errors.
+- For known issues and additional help, review the issue tracker on GitHub.
+
+---
+
 ## 🗑️ Uninstallation
 
 You can seamlessly uninstall the application using standard Windows settings:
@@ -160,6 +190,20 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Smoke.ps1
 ```
 
 The comprehensive smoke test safely backs up current user data, provisions a temporary testing task, validates exception tracking (`GCTM-001`), and restores the environment perfectly.
+
+---
+
+## 🤝 Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+Please see our [CONTRIBUTING.md](CONTRIBUTING.md) file for more detailed guidelines on how to contribute.
+
+---
+
+## 🔒 Security
+
+We take security seriously. Please review our [SECURITY.md](SECURITY.md) policy for information on supported versions and how to report vulnerabilities.
 
 ---
 
