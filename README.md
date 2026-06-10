@@ -10,6 +10,21 @@ Designed for power users, developers, and researchers who rely on Gemini in Chro
 
 ---
 
+## 📑 Table of Contents
+- [🌟 Key Features](#-key-features)
+- [🏗️ Architecture & Tech Stack](#️-architecture--tech-stack)
+- [🛠️ Requirements](#️-requirements)
+- [🚀 Installation](#-installation)
+- [💻 Usage & Tray Menu](#-usage--tray-menu)
+- [📊 Telemetry & Task History](#-telemetry--task-history)
+- [⚙️ Advanced Configuration](#️-advanced-configuration)
+- [🗑️ Uninstallation](#️-uninstallation)
+- [🧪 Developer Verification](#-developer-verification)
+- [🤝 Contributing & Community](#-contributing--community)
+- [📄 License](#-license)
+
+---
+
 ## 🌟 Key Features
 
 - **Automated Scheduling**: Schedule and execute Gemini prompts directly in the Chrome side-panel.
@@ -149,6 +164,16 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Uninstall-GeminiForChr
 
 ---
 
+## 🏗️ Architecture & Tech Stack
+
+This project is built to be a fast, native, and robust Windows desktop application:
+- **Framework:** .NET 8.0
+- **UI:** Windows Forms (WinForms) for a lightweight, native tray application experience.
+- **Automation:** [FlaUI](https://github.com/Roemer/FlaUI) (UIA3) is heavily utilized to safely and reliably automate interactions with Google Chrome's UI structure, locating side-panels and executing prompt sequences dynamically.
+- **Background Scheduling:** Thread-safe, timer-based evaluation loop utilizing lightweight locking mechanisms to avoid main UI thread blocking.
+
+---
+
 ## 🧪 Developer Verification
 
 To verify functionality from a source checkout, execute the following build and test sequence:
@@ -160,6 +185,16 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Smoke.ps1
 ```
 
 The comprehensive smoke test safely backs up current user data, provisions a temporary testing task, validates exception tracking (`GCTM-001`), and restores the environment perfectly.
+
+---
+
+## 🤝 Contributing & Community
+
+We welcome community involvement! Before participating or submitting code, please review our community health files to understand our guidelines and expectations:
+
+- [**Contributing Guidelines**](CONTRIBUTING.md): Instructions on how to build the project locally, run tests, and format pull requests.
+- [**Code of Conduct**](CODE_OF_CONDUCT.md): Our commitment to fostering an open, welcoming, and inclusive environment.
+- [**Security Policy**](SECURITY.md): Instructions for responsibly reporting security vulnerabilities.
 
 ---
 
