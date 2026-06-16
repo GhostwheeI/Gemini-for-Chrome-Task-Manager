@@ -3,6 +3,7 @@
 [![Build Status](https://github.com/Ghostwheel/GeminiForChromeManager/workflows/build/badge.svg)](https://github.com/Ghostwheel/GeminiForChromeManager/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/version-1.0.0-success.svg)](#install)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 **Gemini for Chrome Task Manager** is the premium GUI and system tray companion for scheduling automated prompt executions through Google Chrome's built-in **Ask Gemini** side panel.
 
@@ -160,6 +161,16 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Smoke.ps1
 ```
 
 The comprehensive smoke test safely backs up current user data, provisions a temporary testing task, validates exception tracking (`GCTM-001`), and restores the environment perfectly.
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](https://github.com/Ghostwheel/GeminiForChromeManager/issues). You can also take a look at the [contributing guide](CONTRIBUTING.md).
+
+We expect all contributors to abide by the terms of our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Please review our [Security Policy](SECURITY.md) for reporting vulnerabilities.
 
 ---
 
